@@ -38,7 +38,7 @@ export function Auth() {
       <div className="bg-white rounded-lg shadow-xl w-full max-w-md p-8">
         <div className="flex items-center justify-center mb-6">
           <Package className="w-10 h-10 text-blue-600 mr-2" />
-          <h1 className="text-2xl font-bold text-gray-900">PharmInventory</h1>
+          <h1 className="text-2xl font-bold text-gray-900">Tobinco Pharmaceuticals</h1>
         </div>
 
         <h2 className="text-xl font-semibold text-center mb-6 text-gray-700">
